@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: telegram-retell-bot
+    env: node
+    plan: free
+    startCommand: npm start
